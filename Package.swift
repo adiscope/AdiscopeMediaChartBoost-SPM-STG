@@ -25,8 +25,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdiscopeMediaChartBoost",
-            url: "https://github.com/adiscope/AdiscopeMediaChartBoost-SPM-STG/releases/download/5.7.0-rc.1/AdiscopeMediaChartBoost.xcframework.zip",
-            checksum: "288f2e82e489d58732f53803f3b3a853678cc79068e4f9ea30a7f33294835cc6"
+            url: "https://github.com/adiscope/AdiscopeMediaChartBoost-SPM-STG/releases/download/5.7.0-rc.2/AdiscopeMediaChartBoost.xcframework.zip",
+            checksum: "fb06d9ecaa06637724d5a56910c86f1f3c04d5cf6cba6b14e11ae4384b912fbb"
         ),
     ]
 )
